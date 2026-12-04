@@ -1,1 +1,104 @@
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1c;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(135deg, #101d40, #063b80);
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 2px solid #00aaff;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #00c8ff;
+    text-shadow: 0 0 15px #008cff;
+}
+
+header p {
+    color: #c5d8ff;
+    margin-top: 10px;
+}
+
+/* APRESENTAÇÃO */
+.apresentacao {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.apresentacao h2 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+/* ÁREA DOS PROJETOS */
+.projetos {
+    padding: 30px 8%;
+    text-align: center;
+}
+
+.projetos h2 {
+    color: #00c8ff;
+    margin-bottom: 30px;
+}
+
+/* CARTÕES */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #111d36;
+    padding: 30px 20px;
+    border: 1px solid #087cff;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #007bff;
+}
+
+.card h3 {
+    color: #00c8ff;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #c5d8ff;
+}
+
+/* RODAPÉ */
+footer {
+    background: #050914;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    border-top: 1px solid #087cff;
+    color: #9db9e8;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .projetos {
+        padding: 25px 5%;
+    }
+}
